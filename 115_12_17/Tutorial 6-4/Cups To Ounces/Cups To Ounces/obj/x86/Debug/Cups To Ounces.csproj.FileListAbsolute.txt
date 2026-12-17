@@ -1,0 +1,11 @@
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\Tutorial 6-4\Cups To Ounces\Cups To Ounces\bin\Debug\Cups To Ounces.exe.config
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\Tutorial 6-4\Cups To Ounces\Cups To Ounces\bin\Debug\Cups To Ounces.exe
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\Tutorial 6-4\Cups To Ounces\Cups To Ounces\bin\Debug\Cups To Ounces.pdb
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\Tutorial 6-4\Cups To Ounces\Cups To Ounces\obj\x86\Debug\Cups To Ounces.csproj.AssemblyReference.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\Tutorial 6-4\Cups To Ounces\Cups To Ounces\obj\x86\Debug\Cups_To_Ounces.Form1.resources
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\Tutorial 6-4\Cups To Ounces\Cups To Ounces\obj\x86\Debug\Cups_To_Ounces.Properties.Resources.resources
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\Tutorial 6-4\Cups To Ounces\Cups To Ounces\obj\x86\Debug\Cups To Ounces.csproj.GenerateResource.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\Tutorial 6-4\Cups To Ounces\Cups To Ounces\obj\x86\Debug\Cups To Ounces.csproj.CoreCompileInputs.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\Tutorial 6-4\Cups To Ounces\Cups To Ounces\obj\x86\Debug\Cups To Ounces.exe
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\Tutorial 6-4\Cups To Ounces\Cups To Ounces\obj\x86\Debug\Cups To Ounces.pdb
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_17\Tutorial 6-4\Cups To Ounces\Cups To Ounces\obj\x86\Debug\Cups To Ounces.exe.config
