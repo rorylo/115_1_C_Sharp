@@ -1,0 +1,10 @@
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_24\Display Elements\Display Elements\bin\Debug\Display Elements.exe.config
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_24\Display Elements\Display Elements\bin\Debug\Display Elements.exe
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_24\Display Elements\Display Elements\bin\Debug\Display Elements.pdb
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_24\Display Elements\Display Elements\obj\x86\Debug\Display Elements.csproj.AssemblyReference.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_24\Display Elements\Display Elements\obj\x86\Debug\Display_Elements.Form1.resources
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_24\Display Elements\Display Elements\obj\x86\Debug\Display_Elements.Properties.Resources.resources
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_24\Display Elements\Display Elements\obj\x86\Debug\Display Elements.csproj.GenerateResource.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_24\Display Elements\Display Elements\obj\x86\Debug\Display Elements.csproj.CoreCompileInputs.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_24\Display Elements\Display Elements\obj\x86\Debug\Display Elements.exe
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_24\Display Elements\Display Elements\obj\x86\Debug\Display Elements.pdb
